@@ -1,0 +1,175 @@
+/* ================================================
+   PARAÍSO SUSHI'N PARADISE — Global Styles
+   ================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Paleta principal */
+  --sage: #76846e;
+  --sage-light: #8f9e86;
+  --sage-dark: #5a6655;
+  --sage-pale: #e8ede5;
+
+  --bamboo: #c4a484;
+  --bamboo-light: #d2b48c;
+  --bamboo-pale: #e8d5bc;
+
+  --offwhite: #f5f5f0;
+  --sand: #e3d4b6;
+  --sand-light: #ede3d0;
+
+  --carbon: #2b2b2b;
+  --carbon-light: #4a4a4a;
+
+  /* Tipografia */
+  --font-title: "Bebas Neue", sans-serif;
+  --font-body: "Montserrat", sans-serif;
+
+  /* Utilitários */
+  --transition: 0.3s ease;
+  --radius: 6px;
+  --radius-lg: 14px;
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  --shadow-md: 0 10px 48px rgba(0, 0, 0, 0.13);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  color: var(--carbon);
+  background: var(--offwhite);
+  overflow-x: hidden;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: var(--font-body);
+}
+
+/* ── Layout ── */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section {
+  padding: 110px 0;
+}
+
+/* ── Labels & Títulos ── */
+.section-label {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--bamboo);
+  margin-bottom: 1rem;
+}
+
+.section-title {
+  font-family: var(--font-title);
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  line-height: 1.02;
+  letter-spacing: 0.02em;
+  color: var(--carbon);
+}
+
+/* ── Botões ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.88rem 2.2rem;
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--sage);
+  color: var(--offwhite);
+}
+.btn-primary:hover {
+  background: var(--sage-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(118, 132, 110, 0.38);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--offwhite);
+  border: 1.5px solid rgba(245, 245, 240, 0.55);
+}
+.btn-outline:hover {
+  background: rgba(245, 245, 240, 0.1);
+  border-color: var(--offwhite);
+  transform: translateY(-2px);
+}
+
+.btn-dark {
+  background: var(--carbon);
+  color: var(--offwhite);
+}
+.btn-dark:hover {
+  background: #3d3d3d;
+  transform: translateY(-2px);
+}
+
+/* ── Scroll reveal ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.75s ease,
+    transform 0.75s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.reveal-delay-1 {
+  transition-delay: 0.12s;
+}
+.reveal-delay-2 {
+  transition-delay: 0.24s;
+}
+.reveal-delay-3 {
+  transition-delay: 0.36s;
+}

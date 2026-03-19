@@ -1,0 +1,9 @@
+/* App reset — layout gerenciado pelos componentes individuais */
+#root {
+  min-height: 100vh;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border: none;
+  text-align: left;
+}

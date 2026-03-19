@@ -1,0 +1,138 @@
+/* ── About ── */
+.about {
+  background: var(--offwhite);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+
+/* ── Texto ── */
+.about__text .section-title em {
+  font-style: italic;
+  color: var(--sage);
+}
+
+.about__divider {
+  width: 48px;
+  height: 2px;
+  background: linear-gradient(90deg, var(--bamboo), var(--bamboo-pale));
+  margin: 1.75rem 0;
+  border-radius: 2px;
+}
+
+.about__para {
+  font-size: 0.93rem;
+  font-weight: 300;
+  color: var(--carbon-light);
+  line-height: 1.95;
+  margin-bottom: 1.1rem;
+}
+
+.about__stats {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--sand);
+  flex-wrap: wrap;
+}
+
+.stat__num {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 2.6rem;
+  color: var(--sage);
+  letter-spacing: 0.02em;
+  line-height: 1;
+}
+
+.stat__label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bamboo);
+  margin-top: 0.45rem;
+}
+
+/* ── Visuais ── */
+.about__visuals {
+  position: relative;
+  height: 520px;
+}
+
+.about__img-main {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 76%;
+  height: 83%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.about__img-main img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.about__img-main:hover img {
+  transform: scale(1.04);
+}
+
+.about__img-accent {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 52%;
+  height: 50%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 4px solid var(--offwhite);
+}
+
+.about__img-accent img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.about__img-accent:hover img {
+  transform: scale(1.06);
+}
+
+/* Decoração de onda */
+.about__wave-deco {
+  position: absolute;
+  bottom: 3rem;
+  left: -2rem;
+  width: 120px;
+  opacity: 0.8;
+}
+
+@media (max-width: 960px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+
+  .about__visuals {
+    height: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about__stats {
+    gap: 1.5rem;
+  }
+}
